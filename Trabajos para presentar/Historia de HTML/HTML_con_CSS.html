@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Introducción a HTML</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#8c8a8a;
+margin:40px;
+line-height:1.6;
+}
+
+section{
+background:white;
+padding:30px;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.3);
+}
+
+h1{
+color:#2c3e50;
+}
+
+.codigo{
+background:#000;
+color:#f4f413;
+padding:15px;
+border-radius:5px;
+font-family: monospace;
+}
+
+img{
+width:200px;
+border-radius:10px;
+}
+
+table{
+border-collapse: collapse;
+margin-top:10px;
+}
+
+th, td{
+padding:8px;
+border:1px solid black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section>
+
+<h1>HTML: El lenguaje que construye la Web</h1>
+
+<p>
+HTML significa <b>HyperText Markup Language</b> (Lenguaje de Marcado de Hipertexto).
+Es el lenguaje utilizado para crear la estructura de las páginas web.
+</p>
+
+<p>
+HTML funciona como el <b>esqueleto de un sitio web</b>, organizando el contenido
+para que el navegador pueda mostrar correctamente textos, imágenes, enlaces
+y otros elementos visuales.
+</p>
+
+<p>
+HTML <b>no es un lenguaje de programación</b>.
+Es un <b>lenguaje de marcado</b>, lo que significa que utiliza etiquetas
+para estructurar el contenido de una página.
+</p>
+
+<p>Con HTML podemos agregar diferentes elementos a una página web:</p>
+
+<ul>
+<li>Títulos</li>
+<li>Párrafos</li>
+<li>Imágenes</li>
+<li>Listas</li>
+<li>Tablas</li>
+<li>Enlaces</li>
+</ul>
+
+</section>
+
+<section>
+
+<h1>Historia de HTML</h1>
+
+<p>
+HTML fue creado en 1991 por el científico británico <b>Tim Berners-Lee</b>,
+quien también es considerado el creador de la World Wide Web.
+</p>
+
+<p>
+Su objetivo era permitir compartir documentos entre investigadores
+a través de internet de forma sencilla.
+</p>
+
+<p>
+Con el tiempo HTML fue evolucionando hasta llegar a la versión moderna
+conocida como <b>HTML5</b>.
+</p>
+
+</section>
+
+<section>
+
+<h1>Estructura básica de una página HTML</h1>
+
+<p>Los elementos principales son:</p>
+
+<ul>
+<li><b>&lt;!DOCTYPE html&gt;</b> : Indica que el documento usa HTML5.</li>
+<li><b>&lt;html&gt;</b> : Contiene todo el documento.</li>
+<li><b>&lt;head&gt;</b> : Contiene información sobre la página.</li>
+<li><b>&lt;title&gt;</b> : Define el título de la pestaña del navegador.</li>
+<li><b>&lt;body&gt;</b> : Contiene el contenido visible.</li>
+</ul>
+
+<p><b>Código de ejemplo:</b></p>
+
+<div class="codigo">
+
+&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&lt;head&gt;<br>
+&lt;title&gt;Mi Página&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&lt;h1&gt;¡Hola Mundo!&lt;/h1&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+
+</div>
+
+<p><b>Resultado:</b></p>
+
+<h1>¡Hola Mundo!</h1>
+
+</section>
+
+<section>
+
+<h1>Etiqueta h1</h1>
+
+<p>Se utiliza para crear títulos principales en una página.</p>
+
+<div class="codigo">
+&lt;h1&gt;Este es un título&lt;/h1&gt;
+</div>
+
+<h1>Este es un título</h1>
+
+</section>
+
+<section>
+
+<h1>Etiqueta p</h1>
+
+<p>Sirve para crear párrafos de texto.</p>
+
+<div class="codigo">
+&lt;p&gt;Este es un párrafo&lt;/p&gt;
+</div>
+
+<p>Este es un ejemplo de párrafo.</p>
+
+</section>
+
+<section>
+
+<h1>Etiqueta img</h1>
+
+<p>Permite mostrar imágenes dentro de una página web.</p>
+
+<div class="codigo">
+&lt;img src="imagen.jpg"&gt;
+</div>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg">
+
+</section>
+
+<section>
+
+<h1>Listas en HTML</h1>
+
+<p><b>Lista con viñetas (ul)</b></p>
+
+<div class="codigo">
+
+&lt;ul&gt;<br>
+&lt;li&gt;Elemento 1&lt;/li&gt;<br>
+&lt;li&gt;Elemento 2&lt;/li&gt;<br>
+&lt;li&gt;Elemento 3&lt;/li&gt;<br>
+&lt;/ul&gt;
+
+</div>
+
+<ul>
+<li>Elemento 1</li>
+<li>Elemento 2</li>
+<li>Elemento 3</li>
+</ul>
+
+<p><b>Lista numerada (ol)</b></p>
+
+<div class="codigo">
+
+&lt;ol&gt;<br>
+&lt;li&gt;Elemento 1&lt;/li&gt;<br>
+&lt;li&gt;Elemento 2&lt;/li&gt;<br>
+&lt;li&gt;Elemento 3&lt;/li&gt;<br>
+&lt;/ol&gt;
+
+</div>
+
+<ol>
+<li>Elemento 1</li>
+<li>Elemento 2</li>
+<li>Elemento 3</li>
+</ol>
+
+</section>
+
+<section>
+
+<h1>Tablas en HTML</h1>
+
+<p>Las tablas permiten organizar información en filas y columnas.</p>
+
+<div class="codigo">
+
+&lt;table&gt;<br>
+&lt;tr&gt;<br>
+&lt;th&gt;Lenguaje&lt;/th&gt;<br>
+&lt;th&gt;Uso&lt;/th&gt;<br>
+&lt;/tr&gt;<br>
+
+&lt;tr&gt;<br>
+&lt;td&gt;HTML&lt;/td&gt;<br>
+&lt;td&gt;Estructura web&lt;/td&gt;<br>
+&lt;/tr&gt;<br>
+
+&lt;tr&gt;<br>
+&lt;td&gt;CSS&lt;/td&gt;<br>
+&lt;td&gt;Diseño&lt;/td&gt;<br>
+&lt;/tr&gt;<br>
+
+&lt;tr&gt;<br>
+&lt;td&gt;JavaScript&lt;/td&gt;<br>
+&lt;td&gt;Interactividad&lt;/td&gt;<br>
+&lt;/tr&gt;<br>
+
+&lt;/table&gt;
+
+</div>
+
+<p><b>Resultado:</b></p>
+
+<table>
+
+<tr>
+<th>Lenguaje</th>
+<th>Uso</th>
+</tr>
+
+<tr>
+<td>HTML</td>
+<td>Estructura web</td>
+</tr>
+
+<tr>
+<td>CSS</td>
+<td>Diseño</td>
+</tr>
+
+<tr>
+<td>JavaScript</td>
+<td>Interactividad</td>
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h1>Etiqueta a (Enlaces)</h1>
+
+<p>Permite crear enlaces hacia otras páginas web.</p>
+
+<div class="codigo">
+&lt;a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank"&gt;Ir a HTML&lt;/a&gt;
+</div>
+
+<a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">
+Ir a la documentación completa de HTML
+</a>
+
+</section>
+
+<section>
+
+<h2>Conclusión</h2>
+
+<p>
+HTML es el lenguaje base de todas las páginas web.
+</p>
+
+<p>
+Permite estructurar información mediante etiquetas para mostrar
+textos, imágenes, enlaces, listas y tablas dentro de un navegador.
+</p>
+
+</section>
+
+<section>
+    <h3>Participantes</h3>
+    <ul>
+        <li>Yeifer Rincon</li>
+        <li>Darwin</li>
+        <li>Christian Muñoz</li>
+    </ul>
+</section>
+
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+.titulo1 {
+    color: green;
+}
+
+.parrafo1 .p1{
+color: red;
+font-weight: bold;
+}
+.parrafo1 span{
+    color: orange;
+}
+.titulo2{
+    color: blue;
+}
+.parrafo2 .destacado{
+    color: red;
+}
+.parrafo2 .destacado em{
+    color: blue;
+}
+.parrafo2 span{
+    color: violet;
+}
+.titulo3{
+    text-align: left;
+    color: blue;
+}
+table{
+    width: 50%;
+    border-collapse: collapse;
+    font-family: sans-serif;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.th1{
+    color: orange;
+    font-size: bold;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.th2{
+    color: orange;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.tr1 .td1{
+    color: orange;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.tr1 .td2{
+    color: green;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.tr1 .td3{
+    color: green;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.tr1 .td3 em{
+   color: green;
+ }
+.tr2 .td4{
+    color: red;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.tr2 .td5{
+    color: green;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.tr2 .td5 .to{
+    color: orange;
+}
+.tr2 .td6{
+    color: green;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+tfoot tr td{
+    color: red;
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+.parrafo3{
+    color: green;
+}
+.parrafo4{
+    color: green;
+}
+.parrafo5{
+    color: green;
+}
+.parrafo4 .destaque{
+    color: blueviolet;
+}
+.parrafo5 .po{
+    color: rgb(22, 48, 22);
+}
